@@ -1,6 +1,6 @@
 # Ocean configuration differences
 
-This compares every parameter recorded in `MOM_parameter_doc.all.GFDL` (NWA12-GFDL) and `MOM_parameter_doc.all.NCAR` (NWA12-NCAR). The table is organized by MOM6 module.
+This compares every parameter recorded in `MOM_parameter_doc.all.GFDL` (NWA12-GFDL) and `MOM_parameter_doc.all.oleanderNWA12_1993-2026` (NWA12-NCAR). The table is organized by MOM6 module.
 
 MOM6 only prints a parameter into `MOM_parameter_doc.all` if the code actually calls `get_param(...)` for it during that run, so a parameter missing from one file was never queried.
 
